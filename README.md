@@ -1,2 +1,2 @@
 # html-portofolio
-Test to hos a html website
+Test to host a html website
